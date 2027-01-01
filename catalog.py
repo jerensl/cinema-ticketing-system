@@ -24,7 +24,7 @@ MOVIES = [
         "runtime": 115,
         "rating": "PG-13",
         "description": "Set sail on a big-screen adventure in search of a legendary treasure.",
-        "palette": ["#ed8e54", "#6e3549"],
+        "palette": ["#f04b62", "#45203f"],
         "showtimes": [
             {"time": "12:30 PM", "format": "2D", "sold": ["A4", "B7", "C3", "D8", "E2"]},
             {"time": "3:45 PM", "format": "2D", "sold": ["A2", "C6", "D4", "F7"]},
@@ -38,7 +38,7 @@ MOVIES = [
         "runtime": 140,
         "rating": "TV-MA",
         "description": "A fantasy event about rival houses competing for power across a kingdom.",
-        "palette": ["#bd86e4", "#573d93"],
+        "palette": ["#6489ff", "#24325d"],
         "showtimes": [
             {"time": "1:15 PM", "format": "2D", "sold": ["A3", "B6", "C1", "E8"]},
             {"time": "4:30 PM", "format": "2D", "sold": ["A7", "B2", "D5", "F4"]},
@@ -52,7 +52,7 @@ MOVIES = [
         "runtime": 120,
         "rating": "TV-MA",
         "description": "An upbeat football coach brings a struggling team together with optimism and humor.",
-        "palette": ["#55b9b2", "#164f66"],
+        "palette": ["#e84963", "#263b61"],
         "showtimes": [
             {"time": "12:00 PM", "format": "2D", "sold": ["A8", "B4", "C7", "D2"]},
             {"time": "3:15 PM", "format": "2D", "sold": ["A1", "C5", "E6", "F3"]},
@@ -66,7 +66,7 @@ MOVIES = [
         "runtime": 101,
         "rating": "PG-13",
         "description": "A high-altitude documentary about one climber's attempt to summit all fourteen 8,000-meter mountains.",
-        "palette": ["#7286db", "#302b67"],
+        "palette": ["#69b8ff", "#183e78"],
         "showtimes": [
             {"time": "11:45 AM", "format": "2D", "sold": ["A5", "B1", "C8", "D3"]},
             {"time": "2:50 PM", "format": "2D", "sold": ["A4", "C2", "D7", "E5"]},
