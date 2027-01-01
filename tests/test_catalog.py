@@ -72,6 +72,20 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "today or a future date"):
             save_booking(booking, Path(tempfile.gettempdir()) / "unused-bookings.json")
 
+    def test_site_exposes_language_and_currency_preferences(self):
+        root = Path(__file__).resolve().parents[1]
+        html = (root / "index.html").read_text(encoding="utf-8")
+        javascript = (root / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="language-select"', html)
+        self.assertIn('id="currency-select"', html)
+        self.assertIn('<option value="en">EN</option>', html)
+        self.assertIn('<option value="id">ID</option>', html)
+        self.assertIn('<option value="IDR">IDR</option>', html)
+        self.assertIn('<option value="USD">USD</option>', html)
+        self.assertIn("const translations =", javascript)
+        self.assertIn('currency: "USD"', javascript)
+        self.assertIn("USD_TO_IDR", javascript)
+
     def test_corrupted_booking_archive_reports_an_error(self):
         with tempfile.TemporaryDirectory() as directory:
             archive = Path(directory) / "bookings.json"

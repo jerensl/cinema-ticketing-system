@@ -46,6 +46,9 @@ a { color: inherit; text-decoration: none; }
 .brand-film { fill: var(--accent); }
 .brand-sprocket { fill: var(--bg); }
 .topbar-right { display: flex; align-items: center; gap: 29px; }
+.preference-controls { display: flex; align-items: center; gap: 7px; }
+.preference-control { display: flex; align-items: center; gap: 5px; color: var(--muted); font-size: 9px; }
+.preference-control select { height: 30px; padding: 0 20px 0 7px; border: 1px solid #354563; border-radius: 5px; background: var(--panel); color: #dce5fa; font-size: 10px; cursor: pointer; }
 .location { color: #b9c5dc; font-size: 12px; }
 .location-dot { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 9px rgb(114 214 176 / 55%); }
 .help-link { display: inline-flex; align-items: center; gap: 8px; color: var(--blue-bright); font-size: 12px; font-weight: 600; }
@@ -219,6 +222,7 @@ a { color: inherit; text-decoration: none; }
   .topbar, main, .footer { width: min(100% - 36px, 520px); }
   .topbar { height: 68px; }
   .topbar-right { gap: 13px; }
+  .preference-control > span { display: none; }
   .location { font-size: 0; }
   .location-dot { width: 8px; height: 8px; margin: 0; }
   .help-link { font-size: 11px; }
