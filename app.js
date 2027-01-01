@@ -332,7 +332,7 @@ function renderSummary() {
   const movie = getMovie();
   const showtime = getShowtime();
   elements.movieSummary.textContent = movie
-    ? `${movie.genre} · ${movie.runtime} min · ${movie.rating}`
+    ? `${movie.genre} · ${movie.runtime} ${t("min")} · ${movie.rating}`
     : t("selectMovie");
   elements.orderTitle.textContent = movie?.title || t("chooseMovie");
   elements.orderDetails.textContent = movie ? `${movie.genre} · ${movie.runtime} ${t("min")}` : t("nightStarts");
@@ -347,6 +347,8 @@ function renderSummary() {
     : t("chooseSeatsShort");
   const subtotal = bookingTotal(state.selectedSeats);
   const fee = state.selectedSeats.length ? SERVICE_FEE : 0;
+  $("#premium-price").textContent = money(catalog.pricing.premium);
+  $("#standard-price").textContent = money(catalog.pricing.standard);
   elements.ticketCount.textContent = `${t("tickets")} (${state.selectedSeats.length})`;
   elements.ticketSubtotal.textContent = money(subtotal);
   elements.serviceFee.textContent = money(fee);
@@ -455,8 +457,6 @@ function initialize() {
   $("#receipt-close").addEventListener("click", () => elements.receiptDialog.close());
   $("#done-button").addEventListener("click", () => elements.receiptDialog.close());
   $("#print-ticket").addEventListener("click", () => window.print());
-  $("#premium-price").textContent = money(catalog.pricing.premium);
-  $("#standard-price").textContent = money(catalog.pricing.standard);
   state.movieId = catalog.movies[0]?.id || null;
   state.date = getDates()[0]?.value || null;
   state.showtime = getMovie()?.showtimes[0]?.time || null;
